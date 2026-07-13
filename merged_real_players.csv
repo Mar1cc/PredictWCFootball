@@ -1,0 +1,886 @@
+Nation,Player,age,club_name,Mock_OVR
+France,Mbappe,26,Real Madrid,91
+Egypt,Mohamed Salah,33,Liverpool,91
+England,Bellingham,22,Real Madrid,90
+Netherlands,Virgil van Dijk,33,Liverpool,90
+Spain,Rodri,29,Manchester City,90
+France,Dembele,28,Paris Saint-Germain,90
+Uruguay,Federico Valverde,26,Real Madrid,89
+Brazil,Alisson,32,Liverpool,89
+Portugal,Vitinha,25,Paris Saint-Germain,89
+Brazil,Vinicius Junior,24,Real Madrid,89
+Belgium,Courtois,33,Real Madrid,89
+Spain,Pedri,22,FC Barcelona,89
+Germany,Kimmich,30,FC Bayern München,89
+Spain,Lamine Yamal,17,FC Barcelona,89
+Germany,Wirtz,22,Liverpool,89
+England,Kane,31,FC Bayern München,89
+Morocco,Achraf Hakimi,26,Paris Saint-Germain,89
+Brazil,Raphinha,28,FC Barcelona,89
+Argentina,Lautaro Martinez,27,Inter,88
+Germany,Musiala,22,FC Bayern München,88
+Sweden,Isak,25,Liverpool,88
+England,Saka,23,Arsenal,88
+Brazil,Marquinhos,31,Paris Saint-Germain,87
+Spain,David Raya,29,Arsenal,87
+Sweden,Gyokeres,27,Arsenal,87
+France,Kounde,26,FC Barcelona,87
+Belgium,De Bruyne,34,Napoli,87
+Ecuador,Moises Caicedo,23,Chelsea,87
+France,Saliba,24,Arsenal,87
+France,Maignan,29,AC Milan,87
+Germany,Tah,29,FC Bayern München,87
+England,Rice,26,Arsenal,87
+Netherlands,Frenkie de Jong,28,FC Barcelona,87
+Argentina,Julian Alvarez,25,Atlético Madrid,87
+Portugal,Bruno Fernandes,30,Manchester United,87
+Argentina,Alexis Mac Allister,26,Liverpool,87
+France,Olise,23,FC Bayern München,86
+Turkey,Hakan Calhanoglu,31,Inter,86
+Argentina,Lionel Messi,38,Inter Miami,86
+Spain,Nico Williams,22,Athletic Club,86
+Switzerland,Kobel,27,Borussia Dortmund,86
+Portugal,Nuno Mendes,23,Paris Saint-Germain,86
+Netherlands,Tijjani Reijnders,26,Manchester City,86
+Ecuador,Willian Pacho,23,Paris Saint-Germain,86
+France,Konate,26,Liverpool,86
+Brazil,Bruno Guimaraes,27,Newcastle United,86
+Germany,Rudiger,32,Real Madrid,86
+Portugal,Ruben Dias,28,Manchester City,86
+Spain,Fabian Ruiz,29,Paris Saint-Germain,85
+Spain,Unai Simon,28,Athletic Club,85
+Scotland,McTominay,28,Napoli,85
+South Korea,Heung-Min Son,32,Los Angeles FC,85
+France,Thuram,27,Inter,85
+Brazil,Ederson,31,Fenerbahçe SK,85
+Argentina,Emiliano Martinez,32,Aston Villa,85
+France,Upamecano,26,FC Bayern München,85
+Portugal,Joao Neves,20,Paris Saint-Germain,85
+Brazil,Bremer,28,Juventus,85
+Netherlands,Ryan Gravenberch,23,Liverpool,85
+Germany,Schlotterbeck,25,Borussia Dortmund,85
+Czech Republic,Patrik Schick,29,Bayer 04 Leverkusen,85
+Switzerland,Xhaka,32,Sunderland,85
+France,Kante,34,Al Ittihad,85
+Belgium,Tielemans,28,Aston Villa,85
+Colombia,Luis Diaz,28,FC Bayern München,85
+Spain,Dani Olmo,27,FC Barcelona,85
+Portugal,Cristiano Ronaldo,40,Al Nassr,85
+France,Doue,20,Paris Saint-Germain,85
+Spain,Alejandro Grimaldo,29,Bayer 04 Leverkusen,84
+Canada,Alphonso Davies,24,FC Bayern München,84
+Croatia,Gvardiol,23,Manchester City,84
+England,Pickford,31,Everton,84
+Portugal,Bernardo Silva,30,Manchester City,84
+Argentina,Enzo Fernandez,24,Chelsea,84
+England,James,28,Tottenham Hotspur,84
+France,Barcola,22,Paris Saint-Germain,84
+Belgium,Lukaku,32,Napoli,84
+Netherlands,Denzel Dumfries,29,Inter,84
+France,Tchouameni,25,Real Madrid,84
+Netherlands,Cody Gakpo,26,Liverpool,84
+Algeria,Riyad Mahrez,34,Al Ahli SFC,84
+Spain,Alex Baena,23,Atlético Madrid,84
+Argentina,Exequiel Palacios,26,Bayer 04 Leverkusen,84
+USA,Christian Pulisic,26,AC Milan,84
+Portugal,Diogo Costa,25,FC Porto,84
+Portugal,Rafael Leao,26,AC Milan,84
+Germany,Neuer,39,FC Bayern München,84
+Spain,Marc Cucurella,26,Chelsea,84
+France,Hernandez,27,Al Hilal,84
+England,Watkins,29,Aston Villa,84
+Egypt,Omar Marmoush,26,Manchester City,84
+Argentina,Rodrigo De Paul,31,Inter Miami,84
+Spain,Marcos Llorente,30,Atlético Madrid,84
+Portugal,Ruben Neves,28,Al Hilal,84
+Portugal,Joao Cancelo,31,Al Hilal,84
+Ghana,Thomas Partey,32,Villarreal CF,83
+Uruguay,Jose Maria Gimenez,30,Atlético Madrid,83
+Spain,Martin Zubimendi,26,Arsenal,83
+Germany,Stiller,24,VfB Stuttgart,83
+Croatia,Modric,39,AC Milan,83
+Spain,Gavi,20,FC Barcelona,83
+England,Eze,27,Arsenal,83
+Brazil,Matheus Cunha,26,Manchester United,83
+France,Rabiot,30,AC Milan,83
+England,Gordon,24,Newcastle United,83
+Spain,Joan Garcia,24,FC Barcelona,83
+Belgium,Trossard,30,Arsenal,83
+Netherlands,Nathan Ake,30,Manchester City,83
+Spain,Mikel Merino,29,Arsenal,83
+Uruguay,Ronald Araujo,26,FC Barcelona,83
+Ecuador,Piero Hincapie,23,Arsenal,83
+Ghana,Inaki Williams,31,Athletic Club,83
+Senegal,Sadio Mane,33,Al Nassr,83
+Croatia,Kovacic,31,Manchester City,83
+Germany,Baumann,35,TSG 1899 Hoffenheim,83
+Spain,Ferran Torres,25,FC Barcelona,83
+Colombia,Davinson Sanchez,29,Galatasaray SK,82
+Turkey,Orkun Kokcu,24,Beşiktaş JK,82
+Germany,Nmecha,24,Borussia Dortmund,82
+Netherlands,Jurrien Timber,24,Arsenal,82
+Germany,Anton,28,Borussia Dortmund,82
+Morocco,Yassine Bounou,34,Al Hilal,82
+Austria,Alaba,33,Real Madrid,82
+Germany,Sane,29,Galatasaray SK,82
+Spain,Mikel Oyarzabal,28,Real Sociedad,82
+Germany,Havertz,26,Arsenal,82
+USA,Antonee Robinson,27,Fulham FC,82
+England,Rogers,22,Aston Villa,82
+Germany,Raum,27,RB Leipzig,82
+Austria,Laimer,28,FC Bayern München,82
+Argentina,Cristian Romero,27,Tottenham Hotspur,82
+Netherlands,Micky van de Ven,24,Tottenham Hotspur,82
+Spain,Aymeric Laporte,31,Athletic Club,82
+Spain,Pau Cubarsi,18,FC Barcelona,82
+England,Guehi,24,Crystal Palace,82
+England,Stones,31,Manchester City,82
+Switzerland,Akanji,29,Inter,82
+USA,Malik Tillman,23,Bayer 04 Leverkusen,82
+Belgium,Lukebakio,27,SL Benfica,82
+Japan,Ritsu Doan,27,Eintracht Frankfurt,82
+Spain,Pedro Porro,25,Tottenham Hotspur,82
+Argentina,Geronimo Rulli,33,Olympique de Marseille,82
+Germany,Goretzka,30,FC Bayern München,82
+Brazil,Fabinho,31,Al Ittihad,82
+Morocco,Brahim Diaz,25,Real Madrid,82
+Senegal,Kalidou Koulibaly,34,Al Hilal,82
+England,Konsa,27,Aston Villa,82
+Saudi Arabia,Nasser Al Dawsari,33,Al Hilal,82
+Japan,Takefusa Kubo,24,Real Sociedad,82
+Switzerland,Zakaria,28,AS Monaco,82
+South Korea,Min-Jae Kim,28,FC Bayern München,82
+Belgium,De Ketelaere,24,Atalanta,82
+Scotland,Robertson,31,Liverpool,82
+Argentina,Nicolas Otamendi,37,SL Benfica,82
+Argentina,Giovani Lo Celso,29,Real Betis Balompié,82
+Canada,Jonathan David,25,Juventus,82
+France,Mateta,28,Crystal Palace,82
+Portugal,Francisco Trincao,25,Sporting CP,82
+Croatia,Budimir,33,CA Osasuna,82
+Argentina,Lisandro Martinez,27,Manchester United,81
+Croatia,Perisic,36,PSV,81
+Scotland,McGinn,30,Aston Villa,81
+Netherlands,Teun Koopmeiners,27,Juventus,81
+Croatia,Kramaric,34,TSG 1899 Hoffenheim,81
+France,Cherki,21,Manchester City,81
+Morocco,Nayef Aguerd,29,Olympique de Marseille,81
+England,Henderson,28,Crystal Palace,81
+Portugal,Rui Silva,31,Sporting CP,81
+Germany,Nubel,28,VfB Stuttgart,81
+Turkey,Arda Guler,20,Real Madrid,81
+England,Toney,29,Al Ahli SFC,81
+Algeria,Rayan Ait-Nouri,24,Manchester City,81
+Netherlands,Marten de Roon,34,Atalanta,81
+Ivory Coast,Evan Ndicka,25,Roma,81
+Portugal,Goncalo Inacio,23,Sporting CP,81
+Netherlands,Memphis Depay,31,,81
+Argentina,Giuliano Simeone,22,Atlético Madrid,81
+Sweden,Elanga,23,Newcastle United,81
+Germany,Amiri,28,1. FSV Mainz 05,81
+Colombia,Daniel Munoz,29,Crystal Palace,81
+Brazil,Gabriel Martinelli,24,Arsenal,81
+Switzerland,Freuler,33,Bologna,81
+Argentina,Leonardo Balerdi,26,Olympique de Marseille,81
+Bosnia and Herzegovina,Dzeko,39,Fiorentina,81
+Austria,Sabitzer,31,Borussia Dortmund,80
+Spain,Yeremy Pino,22,Crystal Palace,80
+Ivory Coast,Ousmane Diomande,21,Sporting CP,80
+Belgium,Vanaken,32,Club Brugge KV,80
+Belgium,Doku,23,Manchester City,80
+Morocco,Noussair Mazraoui,27,Manchester United,80
+Netherlands,Jan Paul van Hecke,25,Brighton & Hove Albion,80
+Austria,Schlager,27,RB Leipzig,80
+Norway,Aursnes,29,SL Benfica,80
+Algeria,Mohamed Amine Tougai,25,VfL Wolfsburg,80
+France,Digne,31,Aston Villa,80
+Ivory Coast,Franck Kessie,28,Al Ahli SFC,80
+Spain,Borja Iglesias,32,RC Celta,80
+Brazil,Casemiro,33,Manchester United,80
+Senegal,Nicolas Jackson,24,FC Bayern München,80
+France,Akliouche,23,AS Monaco,80
+Turkey,Kerem Akturkoglu,26,Fenerbahçe SK,80
+England,Anderson,22,Nottingham Forest,80
+Senegal,Edouard Mendy,33,Al Ahli SFC,80
+Netherlands,Noa Lang,26,Napoli,80
+Croatia,Livakovic,30,Girona FC,80
+Ivory Coast,Wilfried Singo,24,Galatasaray SK,80
+Netherlands,Quinten Timber,24,Feyenoord,80
+Belgium,De Cuyper,24,Brighton & Hove Albion,80
+Bosnia and Herzegovina,Demirovic,27,VfB Stuttgart,80
+Brazil,Lucas Paqueta,27,West Ham United,80
+Germany,Undav,28,VfB Stuttgart,80
+Portugal,Goncalo Ramos,24,Paris Saint-Germain,80
+England,Rashford,27,FC Barcelona,80
+England,Livramento,22,Newcastle United,80
+Morocco,Ayoub El Kaabi,32,Olympiacos FC,80
+England,Madueke,23,Arsenal,80
+Mexico,Julian Quinones,28,Al Qadsiah FC,80
+Ghana,Antoine Semenyo,25,AFC Bournemouth,80
+Portugal,Pedro Neto,25,Chelsea,80
+Ivory Coast,Nicolas Pepe,30,Villarreal CF,80
+France,Samba,31,Stade Rennais FC,80
+Uruguay,Rodrigo Bentancur,28,Tottenham Hotspur,80
+Tunisia,Skhiri,30,Eintracht Frankfurt,80
+Croatia,Pasalic,30,Atalanta,80
+Belgium,Theate,25,Eintracht Frankfurt,80
+France,Zaire-Emery,19,Paris Saint-Germain,80
+Portugal,Francisco Conceicao,22,Juventus,79
+Germany,Woltemade,23,Newcastle United,79
+Ivory Coast,Emmanuel Agbadou,28,Wolverhampton Wanderers,79
+Spain,Eric Garcia,24,FC Barcelona,79
+Austria,Posch,28,Como,79
+Scotland,Christie,30,AFC Bournemouth,79
+Netherlands,Justin Kluivert,26,AFC Bournemouth,79
+USA,Tyler Adams,26,AFC Bournemouth,79
+Japan,Wataru Endo,32,Liverpool,79
+Algeria,Amine Gouiri,25,Olympique de Marseille,79
+Norway,Ryerson,27,Borussia Dortmund,79
+Uruguay,Manuel Ugarte,24,Manchester United,79
+Paraguay,Alejandro Kaku Gamarra,30,Al Ain,79
+Belgium,Onana,23,Aston Villa,79
+France,Gusto,22,Chelsea,79
+Belgium,Saelemaekers,26,AC Milan,79
+Japan,Daizen Maeda,27,Celtic,79
+Uruguay,Fernando Muslera,39,Estudiantes de La Plata,79
+Senegal,Iliman Ndiaye,25,Everton,79
+Germany,Beier,22,Borussia Dortmund,79
+Ecuador,Pervis Estupinan,27,AC Milan,79
+Croatia,Vlasic,27,Torino,79
+Uruguay,Darwin Nunez,26,Al Hilal,79
+Argentina,Nico Paz,20,Como,79
+France,Lacroix,25,Crystal Palace,79
+Austria,Lienhart,28,SC Freiburg,79
+Argentina,Nahuel Molina,27,Atlético Madrid,79
+Senegal,Pape Matar Sarr,22,Tottenham Hotspur,79
+USA,Sergino Dest,24,PSV,79
+South Korea,Kang-In Lee,24,Paris Saint-Germain,79
+Japan,Kaishu Sano,24,1. FSV Mainz 05,79
+Norway,Berge,27,Fulham FC,79
+Switzerland,Ndoye,24,Nottingham Forest,79
+Portugal,Joao Felix,25,Al Nassr,79
+Uruguay,Rodrigo Zalazar,25,Sporting Clube de Braga,79
+Colombia,Richard Rios,25,SL Benfica,79
+Bosnia and Herzegovina,Kolasinac,32,Atalanta,79
+Mexico,Santiago Gimenez,24,AC Milan,79
+Netherlands,Donyell Malen,26,Aston Villa,79
+France,Kone,24,Roma,79
+Senegal,Idrissa Gana Gueye,35,Everton,79
+Ivory Coast,Amad Diallo,22,Manchester United,79
+Argentina,Thiago Almada,24,Atlético Madrid,79
+Germany,Pavlovic,21,FC Bayern München,79
+Morocco,Ismael Saibari,23,PSV,79
+Argentina,Juan Musso,31,Atlético Madrid,79
+Argentina,Facundo Medina,26,Olympique de Marseille,79
+Senegal,Ismaila Sarr,27,Crystal Palace,79
+Algeria,Ramy Bensebaini,30,Borussia Dortmund,79
+Portugal,Diogo Dalot,26,Manchester United,79
+Ivory Coast,Evann Guessand,24,Aston Villa,79
+Austria,Danso,26,Tottenham Hotspur,79
+England,Burn,33,Newcastle United,79
+Croatia,Sutalo,25,Ajax,78
+Morocco,Sofyan Amrabat,28,Real Betis Balompié,78
+Iran,Mehdi Taremi,32,Olympiacos FC,78
+Paraguay,Omar Alderete,28,Sunderland,78
+Morocco,Soufiane Rahimi,29,Al Ain,78
+Portugal,Tomas Araujo,23,SL Benfica,78
+Croatia,Stanisic,25,FC Bayern München,78
+England,Spence,24,Tottenham Hotspur,78
+Germany,Thiaw,23,Newcastle United,78
+USA,Weston McKennie,26,Juventus,78
+Austria,Schmid,25,SV Werder Bremen,78
+Mexico,Roberto Alvarado,26,,78
+Croatia,Baturina,22,Como,78
+Czech Republic,Tomas Soucek,30,West Ham United,78
+Croatia,Sucic,22,Real Sociedad,78
+Norway,Strand Larsen,25,Wolverhampton Wanderers,78
+Qatar,Akram Afif,28,,78
+Turkey,Irfan Can Kahveci,29,Fenerbahçe SK,78
+Argentina,Gonzalo Montiel,28,River Plate,78
+Argentina,Nicolas Tagliafico,32,Olympique Lyonnais,78
+Netherlands,Bart Verbruggen,22,Brighton & Hove Albion,78
+Netherlands,Mark Flekken,32,Bayer 04 Leverkusen,78
+Japan,Hiroki Ito,26,FC Bayern München,78
+Belgium,Lammens,22,Manchester United,78
+Argentina,Leandro Paredes,31,Boca Juniors,78
+Netherlands,Jorrel Hato,19,Chelsea,78
+Portugal,Antonio Silva,21,SL Benfica,78
+Netherlands,Wout Weghorst,32,Ajax,78
+Scotland,Ferguson,25,Bologna,78
+Turkey,Yunus Akgun,24,Galatasaray SK,78
+Mexico,Edson Alvarez,27,Fenerbahçe SK,78
+Argentina,Nicolas Gonzalez,27,Atlético Madrid,78
+Sweden,Starfelt,30,RC Celta,78
+Brazil,Danilo,33,Botafogo,78
+Mexico,Erick Sanchez,25,,78
+Turkey,Merih Demiral,27,Al Ahli SFC,78
+Netherlands,Mats Wieffer,25,Brighton & Hove Albion,78
+Uruguay,Mathias Olivera,27,Napoli,78
+Mexico,German Berterame,26,,78
+Colombia,Jhon Arias,27,Wolverhampton Wanderers,78
+Belgium,Debast,21,Sporting CP,78
+Australia,Mathew Ryan,33,Levante UD,78
+Czech Republic,Lukas Provod,28,SK Slavia Praha,78
+Colombia,Johan Mojica,32,RCD Mallorca,78
+Senegal,Yehvann Diouf,25,OGC Nice,78
+Sweden,Hien,26,Atalanta,78
+Czech Republic,Ladislav Krejci,26,Wolverhampton Wanderers,78
+Canada,Alistair Johnston,26,Celtic,78
+Colombia,Juan Camilo Portilla,26,Real Betis Balompié,78
+Turkey,Mert Gunok,36,Beşiktaş JK,78
+Senegal,Pape Gueye,26,Villarreal CF,78
+Mexico,Alexis Vega,27,,78
+Czech Republic,Pavel Sulc,24,Olympique Lyonnais,77
+Colombia,Jefferson Lerma,30,Crystal Palace,77
+Japan,Junya Ito,32,KRC Genk,77
+Sweden,Svensson,23,Borussia Dortmund,77
+Turkey,Ismail Yuksek,26,Fenerbahçe SK,77
+Sweden,Bergvall,19,Tottenham Hotspur,77
+Senegal,Habib Diarra,21,Sunderland,77
+Sweden,Gudmundsson,26,Leeds United,77
+Croatia,Kotarski,25,FC København,77
+Switzerland,Embolo,28,Stade Rennais FC,77
+Scotland,Tierney,28,Celtic,77
+Mexico,Raul Jimenez,34,Fulham FC,77
+Belgium,Moreira,20,RC Strasbourg Alsace,77
+Austria,Friedl,27,SV Werder Bremen,77
+Ghana,Abdul Mumin,27,Rayo Vallecano,77
+Ivory Coast,Guela Doue,22,RC Strasbourg Alsace,77
+Scotland,Adams,28,Torino,77
+Cabo Verde,Costa,24,Villarreal CF,77
+Austria,Seiwald,24,RB Leipzig,77
+South Korea,Jae-Sung Lee,32,1. FSV Mainz 05,77
+Canada,Stephen Eustaquio,28,FC Porto,77
+Portugal,Jose Sa,32,Wolverhampton Wanderers,77
+Ghana,Alexander Djiku,30,,77
+Senegal,Lamine Camara,21,AS Monaco,77
+Algeria,Houssem Aouar,27,Al Ittihad,77
+Bosnia and Herzegovina,Vasilj,29,FC St. Pauli,77
+Algeria,Hicham Boudaoui,25,OGC Nice,77
+Japan,Daichi Kamada,28,Crystal Palace,77
+Portugal,Nelson Semedo,31,Fenerbahçe SK,77
+Morocco,Neil El Aynaoui,23,Roma,77
+Ivory Coast,Ibrahim Sangare,27,Nottingham Forest,77
+South Korea,In-Beom Hwang,28,Feyenoord,77
+Colombia,Yerry Mina,30,Cagliari,77
+Austria,Baumgartner,25,RB Leipzig,77
+Austria,Wimmer,24,VfL Wolfsburg,77
+Switzerland,Elvedi,28,Borussia Mönchengladbach,77
+Japan,Ko Itakura,28,Ajax,77
+Algeria,Nabil Bentaleb,30,Lille OSC,77
+Netherlands,Guus Til,27,PSV,77
+Czech Republic,Adam Hlozek,22,TSG 1899 Hoffenheim,77
+Colombia,Luis Suarez,27,Sporting CP,77
+Colombia,Juan Fernando Quintero,32,River Plate,77
+Ivory Coast,Seko Fofana,30,Stade Rennais FC,77
+Brazil,Wesley,21,Roma,77
+USA,Folarin Balogun,23,AS Monaco,77
+Belgium,Witsel,36,Girona FC,77
+Uzbekistan,Abdukodir Khusanov,21,Manchester City,77
+Turkey,Caglar Soyuncu,29,Fenerbahçe SK,77
+Norway,Berg,27,FK Bodø/Glimt,77
+Netherlands,Brian Brobbey,23,Sunderland,77
+Canada,Cyle Larin,30,Feyenoord,77
+Morocco,Abde Ezzalzouli,23,Real Betis Balompié,77
+Senegal,Moussa Niakhate,29,Olympique Lyonnais,77
+Belgium,Raskin,24,Rangers FC,77
+England,Mainoo,20,Manchester United,77
+Switzerland,Jashari,22,AC Milan,77
+Colombia,Kevin Castano,24,River Plate,77
+Senegal,Pathe Ciss,31,Rayo Vallecano,77
+Germany,Brown,22,Eintracht Frankfurt,77
+Brazil,Endrick,18,Real Madrid,77
+Mexico,Orbelin Pineda,29,AEK Athens,77
+Ivory Coast,Yahia Fofana,24,Çaykur Rizespor,76
+Colombia,Deiver Machado,31,RC Lens,76
+Croatia,Musa,27,FC Dallas,76
+Austria,Mwene,31,1. FSV Mainz 05,76
+Belgium,Castagne,29,Fulham FC,76
+Ivory Coast,Simon Adingra,23,Sunderland,76
+Canada,Moise Bombito,25,OGC Nice,76
+Norway,Nusa,20,RB Leipzig,76
+Morocco,Azzedine Ounahi,25,Girona FC,76
+Algeria,Anis Hadj Moussa,23,Feyenoord,76
+Colombia,Jaminton Campaz,25,Rosario Central,76
+Netherlands,Crysencio Summerville,23,West Ham United,76
+Mexico,Diego Lainez,25,,76
+Switzerland,Okafor,25,Leeds United,76
+Morocco,Bilal El Khannouss,21,VfB Stuttgart,76
+Senegal,Assane Diao,19,Como,76
+Japan,Keito Nakamura,24,Stade de Reims,76
+Croatia,Jakic,28,FC Augsburg,76
+Colombia,Jhon Lucumi,27,Bologna,76
+Turkey,Zeki Celik,28,Roma,76
+Qatar,Edmilson Junior,30,,76
+Uruguay,Santiago Bueno,26,Wolverhampton Wanderers,76
+Belgium,Mechele,32,Club Brugge KV,76
+Turkey,Atakan Karazor,28,VfB Stuttgart,76
+Ghana,Abdul Fatawu Issahaku,21,Leicester City,76
+Sweden,Svanberg,26,VfL Wolfsburg,76
+Tunisia,Ali Abdi,31,OGC Nice,76
+Paraguay,Antonio Sanabria,29,Cremonese,76
+USA,Alejandro Zendejas,27,,76
+England,Trafford,22,Manchester City,76
+Mexico,Carlos Rodriguez,28,,76
+Panama,Amir Murillo,29,Olympique de Marseille,76
+Paraguay,Miguel Almiron,31,Atlanta United,76
+Czech Republic,Tomas Holes,32,SK Slavia Praha,76
+Morocco,Zakaria El Ouahdi,23,KRC Genk,76
+Czech Republic,Michal Sadilek,26,SK Slavia Praha,76
+Switzerland,Mvogo,31,FC Lorient,76
+Turkey,Kaan Ayhan,30,Galatasaray SK,76
+Colombia,David Ospina,36,Atlético Nacional,76
+Ghana,Baba Abdul Rahman,30,PAOK,76
+Japan,Ao Tanaka,26,Leeds United,76
+Norway,Nyland,34,Sevilla FC,76
+Czech Republic,Jindrich Stanek,29,SK Slavia Praha,76
+Portugal,Renato Veiga,21,Villarreal CF,76
+Belgium,Meunier,33,Lille OSC,76
+Switzerland,Sow,28,Sevilla FC,76
+USA,Ricardo Pepi,22,PSV,76
+Portugal,Velho,26,Gençlerbirliği SK,76
+Saudi Arabia,Saud Abdulhamid,25,RC Lens,75
+Algeria,Aissa Mandi,33,Lille OSC,75
+Jordan,Mousa Al-Tamari,28,Stade Rennais FC,75
+Colombia,Alvaro Montero,30,Vélez Sarsfield,75
+Croatia,Fruk,24,,75
+Turkey,Salih Ozcan,27,Borussia Dortmund,75
+Sweden,Ayari,21,Brighton & Hove Albion,75
+Mexico,Marcel Ruiz,24,,75
+South Korea,Dong-Gyeong Lee,27,Gimcheon Sangmu FC,75
+Croatia,Moro,27,Bologna,75
+Scotland,McKenna,28,Dinamo Zagreb,75
+Mexico,Jesus Gallardo,30,,75
+Switzerland,Muheim,27,Hamburger SV,75
+Ivory Coast,Alban Lafont,26,Panathinaikos FC,75
+Australia,Jackson Irvine,32,FC St. Pauli,75
+Senegal,El Hadji Malick Diouf,20,West Ham United,75
+Norway,Thorstvedt,26,Sassuolo,75
+Ecuador,Angelo Preciado,27,Sparta Praha,75
+Czech Republic,Martin Jedlicka,27,Viktoria Plzeň,75
+Ecuador,Joel Ordonez,21,Club Brugge KV,75
+Jordan,Yazan Al-Arab,29,FC Seoul,75
+Czech Republic,Pavel Bucha,27,FC Cincinnati,75
+Czech Republic,Matej Kovar,25,PSV,75
+South Korea,Hyeon-Woo Jo,33,Ulsan HD FC,75
+Brazil,Igor Thiago,24,Brentford,75
+South Korea,Hee-Chan Hwang,29,Wolverhampton Wanderers,75
+Mexico,Cesar Montes,28,,75
+Germany,Leweling,24,VfB Stuttgart,75
+Sweden,Smith,28,FC St. Pauli,75
+Austria,Grillitsch,29,Sporting Clube de Braga,75
+Austria,Affengruber,24,Elche CF,75
+Norway,Schjelderup,21,SL Benfica,75
+Paraguay,Gabriel Avalos,34,Independiente,75
+Canada,Promise David,23,Union Saint-Gilloise,75
+Saudi Arabia,Musab Al Juwayr,22,Al Qadsiah FC,75
+Sweden,Karlstrom,30,Udinese,75
+England,Quansah,22,Bayer 04 Leverkusen,75
+Sweden,Nilsson,28,Club Brugge KV,75
+Switzerland,Vargas,26,Sevilla FC,75
+Paraguay,Alex Arce,30,Independiente Rivadavia,75
+Mexico,Johan Vasquez,26,Genoa,75
+Turkey,Ozan Kabak,25,TSG 1899 Hoffenheim,75
+Japan,Tsuyoshi Watanabe,28,Feyenoord,75
+Argentina,Valentin Barco,20,RC Strasbourg Alsace,75
+Czech Republic,Antonin Kinsky,22,Tottenham Hotspur,75
+Norway,Ajer,27,Brentford,75
+Sweden,Lindelof,30,Aston Villa,75
+Ghana,Ernest Nuamah,21,Olympique Lyonnais,75
+Czech Republic,Tomas Chory,30,SK Slavia Praha,75
+Switzerland,Amdouni,24,Burnley,75
+Portugal,Goncalo Guedes,28,Real Sociedad,75
+Austria,Gregoritsch,31,Brøndby IF,75
+Senegal,Ismail Jakobs,25,Galatasaray SK,75
+Ecuador,Hernan Galindez,38,Huracán,74
+Austria,Prass,24,TSG 1899 Hoffenheim,74
+Croatia,Caleta-Car,28,Real Sociedad,74
+Tunisia,Hannibal,22,Burnley,74
+Switzerland,Rieder,23,FC Augsburg,74
+Scotland,Hickey,23,Brentford,74
+Scotland,Gilmour,24,Napoli,74
+Czech Republic,David Doudera,27,SK Slavia Praha,74
+Czech Republic,Lukas Cerv,24,Viktoria Plzeň,74
+Bosnia and Herzegovina,Dedic,22,SL Benfica,74
+Morocco,Munir Kajoui,36,,74
+Cabo Verde,Varela,30,Al Hazem FC,74
+Senegal,Krepin Diatta,26,AS Monaco,74
+Czech Republic,Matej Vydra,33,Viktoria Plzeň,74
+Switzerland,Aebischer,28,Pisa,74
+Algeria,Fares Chaibi,22,Eintracht Frankfurt,74
+New Zealand,Joe Bell,26,Viking FK,74
+Ghana,Gideon Mensah,26,AJ Auxerre,74
+Croatia,Pongracic,27,Fiorentina,74
+Canada,Tajon Buchanan,26,Villarreal CF,74
+Japan,Yukinari Sugawara,25,SV Werder Bremen,74
+Belgium,De Winter,23,AC Milan,74
+Qatar,Almoez Ali,28,,74
+Czech Republic,Vasil Kusej,25,SK Slavia Praha,74
+Ghana,Alidu Seidu,25,Stade Rennais FC,74
+Egypt,Mohamed Abdelmonem,26,OGC Nice,74
+Mexico,Julian Araujo,23,AFC Bournemouth,74
+Sweden,Holm,25,Bologna,74
+Austria,Kalajdzic,27,LASK Linz,74
+USA,Mark McKenzie,26,Toulouse FC,74
+Czech Republic,Martin Vitik,22,Bologna,74
+Scotland,Hendry,30,Al Ettifaq,74
+Sweden,Johansson,26,Stoke City,74
+USA,Cristian Roldan,30,Seattle Sounders FC,74
+Czech Republic,David Zima,24,SK Slavia Praha,74
+South Korea,Bum-Keun Song,27,Jeonbuk Hyundai Motors,74
+Czech Republic,Mojmir Chytil,26,SK Slavia Praha,74
+Turkey,Can Uzun,19,Eintracht Frankfurt,74
+Canada,Derek Cornelius,27,Rangers FC,74
+Ivory Coast,Clement Akpa,23,AJ Auxerre,74
+Norway,Hauge,25,FK Bodø/Glimt,74
+Uzbekistan,Eldor Shomurodov,30,Medipol Başakşehir FK,74
+Czech Republic,Vaclav Jemelka,30,Viktoria Plzeň,74
+Japan,Ayase Ueda,26,Feyenoord,74
+USA,Auston Trusty,26,Celtic,74
+Paraguay,Andres Cubas,29,Vancouver Whitecaps FC,74
+Turkey,Mert Muldur,26,Fenerbahçe SK,74
+USA,Brenden Aaronson,24,Leeds United,74
+Switzerland,Rodriguez,32,Real Betis Balompié,74
+Netherlands,Robin Roefs,22,Sunderland,74
+Czech Republic,Lukas Hornicek,22,Sporting Clube de Braga,73
+Paraguay,Gustavo Velazquez,34,Cerro Porteño,73
+Czech Republic,Matej Rynes,24,Sparta Praha,73
+Ecuador,Kendry Paez,18,RC Strasbourg Alsace,73
+Mexico,Erik Lira,25,,73
+Mexico,Jorge Sanchez,27,,73
+Australia,Cameron Burgess,29,Swansea City,73
+USA,Haji Wright,27,Coventry City,73
+Czech Republic,Vladimir Coufal,32,TSG 1899 Hoffenheim,73
+Scotland,Shankland,29,Hearts,73
+Czech Republic,Jan Kuchta,28,Sparta Praha,73
+Norway,Wolfe,23,Wolverhampton Wanderers,73
+Czech Republic,Lukas Sadilek,29,Sparta Praha,73
+USA,Miles Robinson,28,FC Cincinnati,73
+Belgium,Penders,19,RC Strasbourg Alsace,73
+Ghana,Lawrence Ati-Zigi,28,FC St.Gallen 1879,73
+Bosnia and Herzegovina,Tabakovic,31,Borussia Mönchengladbach,73
+Algeria,Ramiz Zerrouki,27,FC Twente,73
+Belgium,Seys,20,Club Brugge KV,73
+Paraguay,Matias Galarza,23,River Plate,73
+Norway,Heggem,26,Bologna,73
+Ghana,Jordan Ayew,33,Leicester City,73
+Czech Republic,David Jurasek,24,Beşiktaş JK,73
+Paraguay,Diego Gomez,22,Brighton & Hove Albion,73
+Australia,Harry Souttar,26,Leicester City,73
+England,O'Reilly,20,Manchester City,73
+Canada,Dayne St. Clair,28,Minnesota United FC,73
+Czech Republic,Tomas Vlcek,24,SK Slavia Praha,73
+Bosnia and Herzegovina,Hadziahmetovic,28,Hull City,73
+Paraguay,Julio Enciso,21,RC Strasbourg Alsace,73
+Sweden,Nygren,23,Celtic,73
+Turkey,Aral Simsir,23,FC Midtjylland,73
+Mexico,Cesar Huerta,24,RSC Anderlecht,73
+Uruguay,Facundo Pellistri,23,Panathinaikos FC,73
+Scotland,Souttar,28,Rangers FC,73
+Tunisia,Gharbi,21,FC Augsburg,73
+Spain,Marc Pubill,22,Atlético Madrid,73
+Tunisia,Talbi,27,FC Lorient,73
+Morocco,Chemsdine Talbi,20,Sunderland,73
+Ghana,Christopher Bonsu Baah,20,Al Qadsiah FC,73
+Ghana,Elisha Owusu,27,AJ Auxerre,73
+Sweden,Nordfeldt,36,AIK,72
+Switzerland,Keller,22,BSC Young Boys,72
+France,Risser,20,RC Lens,72
+Cabo Verde,Moreira,30,Columbus Crew,72
+Haiti,Pierrot,30,AEK Athens,72
+Czech Republic,Jaroslav Zeleny,32,Sparta Praha,72
+South Africa,Lyle Foster,24,Burnley,72
+Ghana,Jerome Opoku,26,Medipol Başakşehir FK,72
+Mexico,Carlos Moreno,27,,72
+Senegal,Moustapha Mbow,25,Paris FC,72
+Sweden,Ekdal,26,Burnley,72
+Morocco,Chadi Riad,22,Crystal Palace,72
+Saudi Arabia,Sultan Al Ghannam,31,Al Nassr,72
+Czech Republic,Jakub Markovic,23,SK Slavia Praha,72
+Canada,Liam Millar,25,Hull City,72
+Turkey,Demir Ege Tiknaz,20,Beşiktaş JK,72
+Sweden,Bernhardsson,26,Holstein Kiel,72
+Sweden,Zeneli,22,IF Elfsborg,72
+Saudi Arabia,Nawaf Al Aqidi,25,Al Nassr,72
+Turkey,Ersin Destanoglu,24,Beşiktaş JK,72
+Cabo Verde,Pina,22,Trabzonspor,72
+Norway,Pedersen,24,Torino,72
+Switzerland,Comert,27,Valencia CF,72
+Scotland,Hirst,26,Ipswich Town,72
+Czech Republic,Jan Kliment,31,,72
+Norway,Thorsby,29,Genoa,72
+New Zealand,Liberato Cacace,24,Wrexham,72
+Croatia,Vuskovic,18,Hamburger SV,72
+Ivory Coast,Oumar Diakite,21,Cercle Brugge KSV,72
+Norway,Bobb,21,Manchester City,72
+Austria,Pentz,28,Brøndby IF,72
+Scotland,McLean,33,Norwich City,72
+Saudi Arabia,Hassan Tambakti,26,Al Hilal,72
+Ivory Coast,Parfait Guiagon,24,Royal Charleroi Sporting Club,72
+Bosnia and Herzegovina,Gigovic,23,BSC Young Boys,72
+Switzerland,Fassnacht,31,BSC Young Boys,72
+Bosnia and Herzegovina,Memic,24,Viktoria Plzeň,72
+Canada,Ismael Kone,23,Sassuolo,72
+Czech Republic,Tomas Ladra,28,Viktoria Plzeň,72
+Scotland,Gunn,29,Nottingham Forest,72
+Cabo Verde,Livramento,25,Qarabağ FK,72
+Mexico,Mateo Chavez,21,AZ Alkmaar,72
+Haiti,Ade,35,LDU Quito,72
+Tunisia,Saad,25,FC Augsburg,72
+Uruguay,Federico Vinas,27,Real Oviedo,72
+Tunisia,Achouri,26,FC København,72
+Turkey,Mustafa Eskihellac,28,Trabzonspor,72
+Croatia,Pandur,25,Hull City,72
+Ivory Coast,Ghislain Konan,29,Gil Vicente FC,72
+Mexico,Raul Rangel,25,,72
+Switzerland,Widmer,32,1. FSV Mainz 05,72
+Panama,Luis Mejia,34,Club Nacional de Football,72
+South Korea,Seung-Ho Paik,28,Birmingham City,72
+Croatia,Erlic,27,FC Midtjylland,72
+Czech Republic,Karel Spacil,22,Viktoria Plzeň,71
+Switzerland,Amenda,21,Eintracht Frankfurt,71
+Australia,Cameron Devlin,27,Hearts,71
+Algeria,Ibrahim Maza,19,Bayer 04 Leverkusen,71
+Saudi Arabia,Hassan Kadesh,32,Al Ittihad,71
+Senegal,Bamba Dieng,25,FC Lorient,71
+New Zealand,Marko Stamenic,23,Swansea City,71
+Qatar,Karim Boudiaf,34,,71
+Qatar,Hassan Al-Haydos,34,,71
+Norway,Langas,24,Derby County,71
+Tunisia,Valery,26,Sheffield Wednesday,71
+Croatia,Matanovic,22,SC Freiburg,71
+Scotland,Ralston,26,Celtic,71
+Haiti,Duverne,27,KAA Gent,71
+Scotland,Gannon-Doak,19,AFC Bournemouth,71
+Czech Republic,Adam Karabec,21,Olympique Lyonnais,71
+Qatar,Boualem Khoukhi,34,,71
+Haiti,Arcus,29,Angers SCO,71
+Czech Republic,Robin Hranac,25,TSG 1899 Hoffenheim,71
+South Korea,Seung-Gyu Kim,28,Jeonbuk Hyundai Motors,71
+Scotland,Patterson,23,Everton,71
+Sweden,Zetterstrom,26,Derby County,71
+Sweden,Lagerbielke,25,Sporting Clube de Braga,71
+Scotland,Stewart,28,Southampton,71
+Turkey,Muhammed Sengezer,28,Medipol Başakşehir FK,71
+Sweden,Stroud,23,Mjällby AIF,71
+Scotland,Hyam,29,Wrexham,71
+South Korea,Jin-Seob Park,29,Jeonbuk Hyundai Motors,71
+South Korea,Ji-Sung Eom,23,Swansea City,71
+Australia,Alessandro Circati,21,Parma,71
+Turkey,Ahmetcan Kaplan,22,NEC Nijmegen,71
+Canada,Jonathan Osorio,33,Toronto FC,71
+Cabo Verde,Arcanjo,24,Vitória SC,71
+South Korea,Hyeon-Gyu Oh,24,KRC Genk,71
+South Korea,Jun-Ho Bae,21,Stoke City,71
+Curacao,Chong,25,Sheffield United,71
+Senegal,Cherif Ndiaye,29,Samsunspor,70
+Ecuador,John Yeboah,25,Venezia,70
+Saudi Arabia,Mohammed Al Owais,35,Al Hilal,70
+Saudi Arabia,Ali Majrashi,25,Al Ahli SFC,70
+South Korea,Hyun-Jun Yang,23,Celtic,70
+Haiti,Jean Jacques,25,Philadelphia Union,70
+Czech Republic,Patrik Hellebrand,26,Górnik Zabrze,70
+Ecuador,Yaimar Medina,20,KRC Genk,70
+Australia,Mathew Leckie,34,Melbourne City FC,70
+Ghana,Jonas Adjetey,21,FC Basel 1893,70
+Bosnia and Herzegovina,Hadzikadunic,26,Sampdoria,70
+Czech Republic,Stepan Chaloupek,22,SK Slavia Praha,70
+Paraguay,Roberto Fernandez,37,Cerro Porteño,70
+Bosnia and Herzegovina,Muharemovic,22,Sassuolo,70
+Norway,Selvik,27,Watford,70
+Panama,Orlando Mosquera,30,Al Fayha,70
+Canada,Niko Sigur,21,Hajduk Split,70
+Cabo Verde,Cabral,27,Estrela da Amadora,70
+Switzerland,Itten,28,Fortuna Düsseldorf,70
+Saudi Arabia,Ali Lajami,29,Al Hilal,70
+South Korea,J. Castrop,21,Borussia Mönchengladbach,70
+Australia,Paul Izzo,30,Randers FC,70
+Senegal,Mory Diaw,32,Le Havre AC,70
+New Zealand,Michael Boxall,36,Minnesota United FC,70
+Germany,Karl,24,Fortuna Düsseldorf,70
+Qatar,Lucas Mendes,34,,70
+Czech Republic,Krystof Danek,22,LASK Linz,70
+Ghana,Prince Kwabena Adu,21,Viktoria Plzeň,70
+Australia,Aiden O'Neill,26,New York City FC,70
+Panama,Anibal Godoy,35,San Diego FC,70
+Paraguay,Braian Ojeda,25,Real Salt Lake,70
+Ecuador,Alan Minda,22,Cercle Brugge KSV,70
+South Korea,Gue-Sung Cho,27,FC Midtjylland,70
+Senegal,Antoine Mendy,21,OGC Nice,70
+Qatar,Abdulaziz Hatem,34,,70
+Ivory Coast,Bazoumana Toure,19,TSG 1899 Hoffenheim,70
+Saudi Arabia,Abdulelah Al Amri,28,Al Nassr,70
+Sweden,Sema,31,,70
+Ecuador,Gonzalo Valle,29,LDU Quito,70
+Qatar,Meshaal Barsham,27,,70
+Morocco,Ahmed Reda Tagnaouti,29,,70
+Scotland,Hanley,33,Hibernian,70
+South Korea,Moon-Hwan Kim,29,Daejeon Citizen,69
+Bosnia and Herzegovina,Katic,28,FC Schalke 04,69
+Japan,Ayumu Seko,25,Le Havre AC,69
+Australia,Connor Metcalfe,25,FC St. Pauli,69
+New Zealand,Francis De Vries,30,Auckland FC,69
+South Korea,Jin-Gyu Kim,33,FC Seoul,69
+Mexico,Obed Vargas,19,Seattle Sounders FC,69
+Norway,Tangvik,22,Rosenborg BK,69
+Tunisia,Tounekti,22,Celtic,69
+Ghana,Augustine Boakye,24,AS Saint-Étienne,69
+Ghana,Brandon Thomas-Asante,26,Coventry City,69
+Uruguay,Juan Manuel Sanabria,23,Defensa y Justicia,69
+Australia,Kai Trewin,24,Melbourne City FC,69
+Colombia,Jhon Cordoba,24,Instituto Atlético Central Córdoba,69
+New Zealand,Tyler Bindon,20,Sheffield United,69
+Panama,Andres Andrade,26,LASK Linz,69
+Algeria,Jaouen Hadjam,22,BSC Young Boys,69
+Canada,Maxime Crepeau,31,Portland Timbers,69
+Japan,Shogo Taniguchi,33,Sint-Truidense VV,69
+Senegal,Ilay Camara,22,RSC Anderlecht,69
+Switzerland,Jaquez,22,VfB Stuttgart,69
+Qatar,Bassam Al-Rawi,27,,69
+Haiti,Placide,37,Sporting Club Bastia,69
+South Korea,Gi-Hyuk Lee,24,Gangwon FC,69
+Curacao,Bacuna,27,Gaziantep FK,69
+Bosnia and Herzegovina,Bazdar,21,Real Zaragoza,69
+Ghana,Kwasi Sibo,27,Real Oviedo,69
+Paraguay,Jose Canale,28,Lanús,69
+South Korea,Han-Beom Lee,23,FC Midtjylland,69
+Cabo Verde,Monteiro,31,PEC Zwolle,69
+Belgium,N'Goy,22,Lille OSC,69
+Australia,Jordan Bos,22,Feyenoord,69
+Tunisia,Ben Ouanes,30,Kasımpaşa SK,69
+South Korea,Tae-Seok Lee,22,FK Austria Wien,69
+Canada,Ali Ahmed,24,Vancouver Whitecaps FC,68
+Ecuador,Jordy Alcivar,25,Independiente del Valle,68
+Mexico,Alex Padilla,21,Athletic Club,68
+Japan,Koki Ogawa,27,NEC Nijmegen,68
+Ghana,Kojo Oppong Peprah,21,OGC Nice,68
+Ivory Coast,Mohamed Kone,23,Royal Charleroi Sporting Club,68
+Bosnia and Herzegovina,Burnic,27,Karlsruher SC,68
+Iraq,Merchas Doski,25,Viktoria Plzeň,68
+Canada,Joel Waterman,29,Chicago Fire,68
+Colombia,Gustavo Puerta,21,Racing Santander,68
+Sweden,Ali,27,Malmö FF,68
+Cabo Verde,Lopes,25,CD Leganés,68
+Iraq,Ibrahim Bayesh,25,Al Riyadh,68
+Curacao,Sambo,23,Sparta Rotterdam,68
+Czech Republic,Denis Visinsky,22,Viktoria Plzeň,68
+Scotland,Dykes,29,Birmingham City,68
+Qatar,Pedro Miguel,34,,68
+Australia,Mohamed Toure,21,Randers FC,68
+New Zealand,Finn Surman,21,Portland Timbers,68
+Austria,Svoboda,26,Venezia,68
+Qatar,Homam Al-Amin,25,,68
+Iraq,Zidane Iqbal,22,FC Utrecht,68
+Norway,Aasgaard,23,Rangers FC,68
+Tunisia,Bronn,30,Servette FC,68
+Panama,Jose Fajardo,31,Universidad Católica del Ecuador,68
+Qatar,Tarek Salman,27,,68
+Saudi Arabia,Ayman Yahya,24,Al Nassr,68
+Panama,Jose Cordoba,24,Norwich City,68
+Austria,Schopf,31,Wolfsberger AC,68
+Qatar,Ahmed Fathi,32,,68
+Czech Republic,Christophe Kabongo,21,Viktoria Plzeň,68
+Canada,Nathan-Dylan Saliba,21,RSC Anderlecht,68
+Austria,Wiegele,24,Viktoria Plzeň,67
+Saudi Arabia,Abdullah Al Khaibari,29,Al Nassr,67
+Australia,Ajdin Hrustic,28,Heracles Almelo,67
+Australia,Nestory Irankunda,19,Watford,67
+Tunisia,Mahmoud,25,FC Lugano,67
+Ecuador,Anthony Valencia,21,Royal Antwerp FC,67
+New Zealand,Callum McCowatt,26,Silkeborg IF,67
+Qatar,Ahmed Al-Ganehi,24,,67
+Saudi Arabia,Ziyad Al Johani,23,Al Ahli SFC,67
+USA,Sebastian Berhalter,24,Vancouver Whitecaps FC,67
+Bosnia and Herzegovina,Bajraktarevic,20,PSV,67
+Tunisia,Ben Slimane,24,Norwich City,67
+Saudi Arabia,Moteb Al Harbi,25,Al Hilal,67
+Cabo Verde,Santos,30,Swansea City,67
+Curacao,Kuwas,32,FC Volendam,67
+Canada,Mathieu Choiniere,26,Los Angeles FC,67
+Czech Republic,Adam Sevinsky,21,Sparta Praha,67
+Bosnia and Herzegovina,Tahirovic,22,Brøndby IF,67
+South Africa,Ime Okon,21,Hannover 96,67
+South Korea,Tae-Hyeong Kim,28,Jeonbuk Hyundai Motors,67
+Iraq,Aimar Sher,22,Sarpsborg 08 FF,67
+Australia,Aziz Behich,34,Melbourne City FC,67
+New Zealand,Nando Pijnaker,26,Auckland FC,67
+Australia,Awer Mabil,29,CD Castellón,67
+Ecuador,Kevin Rodriguez,25,Union Saint-Gilloise,67
+Ecuador,Denil Castillo,21,FC Midtjylland,67
+Ghana,Caleb Yirenkyi,19,FC Nordsjælland,67
+Switzerland,Manzambi,19,SC Freiburg,67
+Scotland,Kelly,29,Rangers FC,67
+Scotland,Gordon,42,Hearts,67
+Ghana,Joseph Anang,25,St Patrick's Athletic FC,67
+New Zealand,Alex Rufer,29,Wellington Phoenix,67
+Ecuador,Nilson Angulo,22,RSC Anderlecht,67
+Bosnia and Herzegovina,Mujakic,27,Eyüpspor,67
+Cabo Verde,Mendes,29,CD Nacional,66
+Saudi Arabia,Saleh Al Shehri,35,Al Riyadh,66
+Turkey,Deniz Gul,20,FC Porto,66
+Algeria,Rafik Belghali,23,Hellas Verona FC,66
+New Zealand,Ryan Thomas,30,PEC Zwolle,66
+Curacao,Noslin,22,Telstar,66
+Czech Republic,Vaclav Sejk,23,SC Heerenveen,66
+Iraq,Ali Al-Hamadi,23,Luton Town,66
+Ecuador,Jordy Caicedo,27,Real Sporting de Gijón,66
+Haiti,Etienne Jr,28,Toronto FC,66
+Ivory Coast,Yan Diomande,18,RB Leipzig,66
+Morocco,Samir El Mourabet,19,RC Strasbourg Alsace,66
+Iraq,Marko Farji,21,Strømsgodset IF,66
+Iraq,Kevin Yakob,24,Aarhus Gymnastikforening,66
+Curacao,Floranus,26,PEC Zwolle,66
+Qatar,Mohammed Muntari,31,,66
+Uzbekistan,Abbosbek Fayzullaev,21,Medipol Başakşehir FK,65
+Qatar,Assim Madibo,28,,65
+Saudi Arabia,Ahmed Al Kassar,30,Al Ettifaq,65
+Norway,Falchener,22,Viking FK,65
+Australia,Patrick Beach,21,Melbourne City FC,65
+Iraq,Amir Al-Ammari,27,Cracovia,65
+Paraguay,Orlando Gill,25,San Lorenzo de Almagro,65
+Haiti,Deedson,24,FC Dallas,65
+Spain,Victor Munoz,21,CA Osasuna,65
+South Korea,Young-Woo Seol,35,Ulsan HD FC,65
+Uruguay,Nicolas de la Cruz,19,Club Nacional de Football,65
+Australia,Nishan Velupillay,24,Melbourne Victory,65
+Panama,Azarias Londono,24,Universidad Católica del Ecuador,65
+Panama,Carlos Harvey,25,Minnesota United FC,65
+Qatar,Yusuf Abdurisag,25,,65
+Bosnia and Herzegovina,Lukic,26,Universitatea Cluj,64
+Qatar,Salah Zakaria,26,,64
+Ivory Coast,Christ Oulai,19,Trabzonspor,64
+Bosnia and Herzegovina,Celik,18,RC Lens,64
+Australia,Jacob Italiano,23,Grazer AK 1902,64
+Curacao,Martha,21,Rotherham United,64
+Ghana,Paul Reverson,20,Ajax,63
+Czech Republic,Lukas Ambros,21,Górnik Zabrze,63
+Bosnia and Herzegovina,Alajbegovic,17,FC Red Bull Salzburg,63
+Tunisia,Neffati,20,IFK Norrköping,63
+Saudi Arabia,Alaa Al Hajji,29,NEOM SC,63
+Morocco,Ayoube Amaimouni,20,TSG 1899 Hoffenheim II,63
+South Africa,Samukelo Kabini,21,Molde FK,63
+Scotland,Curtis,18,Rangers FC,63
+Haiti,Experience,26,AS Nancy Lorraine,62
+New Zealand,Callan Elliot,25,Auckland FC,62
+Curacao,Comenencia,21,FC Zürich,62
+Iraq,Ali Jasim,21,Al-Najma SC,62
+New Zealand,Lachlan Bayliss,22,Newcastle Jets,62
+Jordan,Ibrahim Sabra,19,Göztepe SK,61
+Saudi Arabia,Mohammed Abu Al Shamat,22,Al Ahli SFC,61
+Curacao,Bodak,23,Telstar,60
+New Zealand,Jesse Randall,22,Auckland FC,60
+Saudi Arabia,Salem Al Dawsari,32,Al Kholood,60
+Canada,Luc de Fougerolles,19,FCV Dender EH,60
+New Zealand,Michael Woud,26,Auckland FC,60
+Saudi Arabia,Khalid Al Ghannam,25,Al-Najma SC,60
+Australia,Lucas Herrington,17,Brisbane Roar,59
+Australia,Tete Yengi,24,Livingston FC,59
+Tunisia,Arous,20,Kasımpaşa SK,59
+Paraguay,Alexandro Maidana,19,Guaraní,58
+Norway,Haaland,20,SK Brann,58
+South Africa,Olwethu Makhanya,21,Philadelphia Union,57
+Japan,Keisuke Goto,20,Sint-Truidense VV,57
+Haiti,Joseph,19,FC Sion,56
+Haiti,Paugain,23,SV Zulte Waregem,55
+Australia,Paul Okon Jr,20,Sydney FC,52
+South Korea,Yu-Min Cho,22,Gangwon FC,51
